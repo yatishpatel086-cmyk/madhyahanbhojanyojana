@@ -1,0 +1,6 @@
+{
+  "name": "ભીખાપુરા પ્રાથમિક શાળા - PM POSHAN MDM પત્રક",
+  "description": "ભીખાપુરા પ્રાથમિક શાળા માટે મધ્યાહન ભોજન, અલ્પહાર અને દૈનિક હાજરી પત્રક એપ (ST, OBC, SC, અન્ય - કુમાર/કન્યા વર્ગીકરણ સાથે)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
